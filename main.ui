@@ -7,103 +7,57 @@
     <x>0</x>
     <y>0</y>
     <width>1250</width>
-    <height>703</height>
+    <height>750</height>
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Детские игрушки</string>
-  </property>
-  <property name="windowIcon">
-   <iconset>
-    <normaloff>icon/form_icon.png</normaloff>icon/form_icon.png</iconset>
-  </property>
-  <property name="styleSheet">
-   <string notr="true">color: rgb(0, 0, 127);</string>
+   <string>Ветеринарная клиника</string>
   </property>
   <widget class="QWidget" name="centralwidget">
    <widget class="QTableView" name="tableView">
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>30</y>
+      <y>40</y>
       <width>931</width>
-      <height>311</height>
+      <height>271</height>
      </rect>
-    </property>
-    <property name="font">
-     <font>
-      <pointsize>10</pointsize>
-     </font>
     </property>
    </widget>
    <widget class="QPushButton" name="pushButton_2">
     <property name="geometry">
      <rect>
       <x>770</x>
-      <y>350</y>
+      <y>320</y>
       <width>171</width>
       <height>30</height>
      </rect>
     </property>
-    <property name="font">
-     <font>
-      <pointsize>12</pointsize>
-     </font>
-    </property>
-    <property name="styleSheet">
-     <string notr="true">color: rgb(0, 0, 127);</string>
-    </property>
     <property name="text">
      <string>Удалить строку</string>
-    </property>
-    <property name="icon">
-     <iconset>
-      <normaloff>icon/delete.ico</normaloff>icon/delete.ico</iconset>
     </property>
    </widget>
    <widget class="QPushButton" name="pushButton">
     <property name="geometry">
      <rect>
       <x>590</x>
-      <y>350</y>
+      <y>320</y>
       <width>171</width>
       <height>30</height>
      </rect>
     </property>
-    <property name="font">
-     <font>
-      <pointsize>12</pointsize>
-     </font>
-    </property>
-    <property name="styleSheet">
-     <string notr="true">color: rgb(0, 0, 127);</string>
-    </property>
     <property name="text">
      <string>Добавить строку</string>
-    </property>
-    <property name="icon">
-     <iconset>
-      <normaloff>icon/plus.ico</normaloff>icon/plus.ico</iconset>
     </property>
    </widget>
    <widget class="QGroupBox" name="groupBox">
     <property name="geometry">
      <rect>
       <x>950</x>
-      <y>26</y>
+      <y>30</y>
       <width>291</width>
-      <height>241</height>
+      <height>280</height>
      </rect>
-    </property>
-    <property name="font">
-     <font>
-      <pointsize>12</pointsize>
-      <italic>false</italic>
-      <underline>false</underline>
-     </font>
-    </property>
-    <property name="styleSheet">
-     <string notr="true">color: rgb(0, 0, 127);</string>
     </property>
     <property name="title">
      <string>Поиск</string>
@@ -111,30 +65,6 @@
     <property name="alignment">
      <set>Qt::AlignCenter</set>
     </property>
-    <property name="flat">
-     <bool>false</bool>
-    </property>
-    <property name="checkable">
-     <bool>false</bool>
-    </property>
-    <widget class="QTextEdit" name="textEdit">
-     <property name="geometry">
-      <rect>
-       <x>10</x>
-       <y>80</y>
-       <width>271</width>
-       <height>31</height>
-      </rect>
-     </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
-     </property>
-     <property name="placeholderText">
-      <string>Название игрушки</string>
-     </property>
-    </widget>
     <widget class="QComboBox" name="comboBox">
      <property name="geometry">
       <rect>
@@ -144,139 +74,99 @@
        <height>31</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
+     <property name="placeholderText">
+      <string>Владелец</string>
      </property>
-     <property name="currentText">
-      <string/>
+    </widget>
+    <widget class="QComboBox" name="comboBox_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>271</width>
+       <height>31</height>
+      </rect>
      </property>
-     <property name="currentIndex">
-      <number>-1</number>
+     <property name="placeholderText">
+      <string>Вид питомца</string>
+     </property>
+    </widget>
+    <widget class="QDateEdit" name="dateEdit">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>271</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="date">
+      <date>2000-01-01</date>
+     </property>
+    </widget>
+    <widget class="QDateEdit" name="dateEdit_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>180</y>
+       <width>271</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="date">
+      <date>2026-07-04</date>
      </property>
     </widget>
     <widget class="QLabel" name="label">
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>140</y>
-       <width>61</width>
+       <y>110</y>
+       <width>261</width>
        <height>20</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
-     </property>
      <property name="text">
-      <string>Цена от:</string>
+      <string>Дата рождения (от)</string>
      </property>
     </widget>
     <widget class="QLabel" name="label_2">
      <property name="geometry">
       <rect>
-       <x>180</x>
-       <y>140</y>
-       <width>21</width>
+       <x>10</x>
+       <y>160</y>
+       <width>261</width>
        <height>20</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
-     </property>
      <property name="text">
-      <string>до:</string>
+      <string>Дата рождения (до)</string>
      </property>
     </widget>
     <widget class="QPushButton" name="pushButton_5">
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>180</y>
+       <y>225</y>
        <width>131</width>
        <height>41</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
-     </property>
-     <property name="styleSheet">
-      <string notr="true">
-color: rgb(0, 0, 127);</string>
-     </property>
      <property name="text">
       <string>Поиск</string>
-     </property>
-     <property name="icon">
-      <iconset>
-       <normaloff>icon/search.ico</normaloff>icon/search.ico</iconset>
      </property>
     </widget>
     <widget class="QPushButton" name="pushButton_6">
      <property name="geometry">
       <rect>
        <x>150</x>
-       <y>180</y>
+       <y>225</y>
        <width>131</width>
        <height>41</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
-     </property>
-     <property name="styleSheet">
-      <string notr="true">color: rgb(0, 0, 127);</string>
-     </property>
      <property name="text">
       <string>Сбросить</string>
-     </property>
-     <property name="icon">
-      <iconset>
-       <normaloff>icon/refresh.ico</normaloff>icon/refresh.ico</iconset>
-     </property>
-    </widget>
-    <widget class="QDoubleSpinBox" name="doubleSpinBox">
-     <property name="geometry">
-      <rect>
-       <x>80</x>
-       <y>131</y>
-       <width>71</width>
-       <height>31</height>
-      </rect>
-     </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
-     </property>
-     <property name="maximum">
-      <double>100000.000000000000000</double>
-     </property>
-    </widget>
-    <widget class="QDoubleSpinBox" name="doubleSpinBox_2">
-     <property name="geometry">
-      <rect>
-       <x>210</x>
-       <y>130</y>
-       <width>71</width>
-       <height>31</height>
-      </rect>
-     </property>
-     <property name="font">
-      <font>
-       <pointsize>12</pointsize>
-      </font>
-     </property>
-     <property name="maximum">
-      <double>1000000.000000000000000</double>
      </property>
     </widget>
    </widget>
@@ -289,11 +179,6 @@ color: rgb(0, 0, 127);</string>
       <height>201</height>
      </rect>
     </property>
-    <property name="font">
-     <font>
-      <pointsize>10</pointsize>
-     </font>
-    </property>
    </widget>
    <widget class="QPushButton" name="pushButton_4">
     <property name="geometry">
@@ -304,20 +189,8 @@ color: rgb(0, 0, 127);</string>
       <height>30</height>
      </rect>
     </property>
-    <property name="font">
-     <font>
-      <pointsize>12</pointsize>
-     </font>
-    </property>
-    <property name="styleSheet">
-     <string notr="true">color: rgb(0, 0, 127);</string>
-    </property>
     <property name="text">
      <string>Удалить строку</string>
-    </property>
-    <property name="icon">
-     <iconset>
-      <normaloff>icon/delete.ico</normaloff>icon/delete.ico</iconset>
     </property>
    </widget>
    <widget class="QPushButton" name="pushButton_3">
@@ -329,90 +202,58 @@ color: rgb(0, 0, 127);</string>
       <height>30</height>
      </rect>
     </property>
-    <property name="font">
-     <font>
-      <pointsize>12</pointsize>
-     </font>
-    </property>
-    <property name="styleSheet">
-     <string notr="true">color: rgb(0, 0, 127);</string>
-    </property>
     <property name="text">
      <string>Добавить строку</string>
-    </property>
-    <property name="icon">
-     <iconset>
-      <normaloff>icon/plus.ico</normaloff>icon/plus.ico</iconset>
     </property>
    </widget>
    <widget class="QLabel" name="label_5">
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>2</y>
+      <y>10</y>
       <width>161</width>
       <height>21</height>
      </rect>
     </property>
     <property name="font">
      <font>
-      <family>MS Shell Dlg 2</family>
       <pointsize>12</pointsize>
       <weight>75</weight>
-      <italic>false</italic>
       <bold>true</bold>
      </font>
     </property>
     <property name="text">
-     <string>Каталог игрушек</string>
-    </property>
-    <property name="textFormat">
-     <enum>Qt::RichText</enum>
+     <string>Список питомцев</string>
     </property>
    </widget>
    <widget class="QLabel" name="label_6">
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>391</y>
+      <y>390</y>
       <width>931</width>
       <height>21</height>
      </rect>
     </property>
     <property name="font">
      <font>
-      <family>MS Shell Dlg 2</family>
       <pointsize>12</pointsize>
       <weight>75</weight>
-      <italic>false</italic>
       <bold>true</bold>
      </font>
     </property>
     <property name="text">
-     <string>Отзывы об игрушке</string>
-    </property>
-    <property name="textFormat">
-     <enum>Qt::RichText</enum>
+     <string>Приёмы питомца</string>
     </property>
    </widget>
    <widget class="QGroupBox" name="groupBox_2">
     <property name="geometry">
      <rect>
       <x>950</x>
-      <y>290</y>
+      <y>320</y>
       <width>291</width>
       <height>211</height>
      </rect>
-    </property>
-    <property name="font">
-     <font>
-      <pointsize>12</pointsize>
-      <italic>false</italic>
-      <underline>false</underline>
-     </font>
-    </property>
-    <property name="styleSheet">
-     <string notr="true">color: rgb(0, 0, 127);</string>
     </property>
     <property name="title">
      <string>Информационная панель</string>
@@ -420,119 +261,60 @@ color: rgb(0, 0, 127);</string>
     <property name="alignment">
      <set>Qt::AlignCenter</set>
     </property>
-    <property name="flat">
-     <bool>false</bool>
-    </property>
-    <property name="checkable">
-     <bool>false</bool>
-    </property>
     <widget class="QLabel" name="label_3">
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>50</y>
-       <width>241</width>
+       <y>40</y>
+       <width>271</width>
        <height>21</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>10</pointsize>
-      </font>
-     </property>
-     <property name="styleSheet">
-      <string notr="true">color: rgb(0, 0, 0);</string>
-     </property>
      <property name="text">
-      <string>Минимальная цена игрушки: </string>
+      <string>Минимальная дата рождения: </string>
      </property>
     </widget>
     <widget class="QLabel" name="label_4">
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>90</y>
-       <width>241</width>
+       <y>80</y>
+       <width>271</width>
        <height>21</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>10</pointsize>
-      </font>
-     </property>
-     <property name="styleSheet">
-      <string notr="true">color: rgb(0, 0, 0);</string>
-     </property>
      <property name="text">
-      <string>Максимальная цена игрушки:</string>
+      <string>Максимальная дата рождения:</string>
      </property>
     </widget>
     <widget class="QLabel" name="label_7">
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>130</y>
-       <width>241</width>
+       <y>120</y>
+       <width>271</width>
        <height>21</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>10</pointsize>
-      </font>
-     </property>
-     <property name="styleSheet">
-      <string notr="true">color: rgb(0, 0, 0);</string>
-     </property>
      <property name="text">
-      <string>Количество всех игрушек:</string>
+      <string>Наибольшее кол-во приёмов:</string>
      </property>
     </widget>
     <widget class="QLabel" name="label_8">
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>170</y>
-       <width>241</width>
+       <y>160</y>
+       <width>271</width>
        <height>21</height>
       </rect>
      </property>
-     <property name="font">
-      <font>
-       <pointsize>10</pointsize>
-      </font>
-     </property>
-     <property name="styleSheet">
-      <string notr="true">color: rgb(0, 0, 0);</string>
-     </property>
      <property name="text">
-      <string>Стоимость всех игрушек:</string>
+      <string>Наименьшее кол-во приёмов:</string>
      </property>
     </widget>
    </widget>
   </widget>
-  <widget class="QMenuBar" name="menubar">
-   <property name="geometry">
-    <rect>
-     <x>0</x>
-     <y>0</y>
-     <width>1250</width>
-     <height>21</height>
-    </rect>
-   </property>
-  </widget>
-  <widget class="QStatusBar" name="statusbar"/>
-  <action name="action">
-   <property name="text">
-    <string>Разделы</string>
-   </property>
-  </action>
-  <action name="action_2">
-   <property name="text">
-    <string>Издательства</string>
-   </property>
-  </action>
  </widget>
  <resources/>
  <connections/>
